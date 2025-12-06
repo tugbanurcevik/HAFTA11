@@ -1,0 +1,14 @@
+SELECT        SUM(sut_lt) * 40 AS Güncel_fiyatlandırma
+FROM            alinan_sut  
+
+
+//////////////////////////////
+
+
+SELECT        DATEDIFF(DAY, '20140213' - '20161225',) AS [gün farkı]
+FROM            alinan_sut
+
+///////////////////////////// 
+
+
+TUĞBA NUR ÇEVİK
